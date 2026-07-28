@@ -1,7 +1,7 @@
 import React from 'react';
 import { ResumeData, TemplateSettings } from '../../types';
 import { colorPalettes, fontFamilies } from '../../utils/themeUtils';
-import { Mail, Phone, MapPin, Linkedin, Globe, Sparkles } from 'lucide-react';
+import { Mail, Phone, MapPin, Linkedin, Globe } from 'lucide-react';
 
 interface Props {
   resume: ResumeData;
@@ -26,9 +26,6 @@ export const CreativeBoldTemplate: React.FC<Props> = ({ resume, settings }) => {
       >
         <div className="relative z-10 flex flex-col md:flex-row items-center gap-6 justify-between">
           <div className="space-y-2 text-center md:text-left">
-            <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-white/20 text-white backdrop-blur-xs">
-              <Sparkles className="w-3.5 h-3.5" /> Curriculo Profissional
-            </span>
             <h1 className="text-3xl md:text-4xl font-black tracking-tight">{personalInfo.fullName || 'Seu Nome'}</h1>
             <p className="text-lg font-medium text-white/90">{personalInfo.headline || 'Design / Produto / Tech'}</p>
 

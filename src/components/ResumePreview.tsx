@@ -135,12 +135,6 @@ export const ResumePreview: React.FC<Props> = ({ resume, settings, onSettingsCha
           isFitToOnePage ? 'fit-one-page' : ''
         } font-size-${settings.fontSize || 'md'} spacing-${settings.spacing || 'comfortable'}`}
       >
-        {isFitToOnePage && (
-          <div className="absolute -top-3 left-4 bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-[10px] font-bold px-3 py-0.5 rounded-full uppercase tracking-wider shadow-md z-10 flex items-center gap-1.5 border border-white/20">
-            <Sparkles className="w-3 h-3 text-yellow-300" />
-            <span>Formato 1 Página A4 Otimizado</span>
-          </div>
-        )}
         {renderTemplate()}
       </div>
     </div>

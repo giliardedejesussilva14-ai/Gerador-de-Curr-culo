@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* Font size presets */
+  .font-size-sm {
+    font-size: 0.88em;
+  }
+  .font-size-lg {
+    font-size: 1.1em;
+  }
+
+  /* Spacing presets */
+  .spacing-compact .space-y-6 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.85rem !important;
+  }
+  .spacing-compact .space-y-4 > :not([hidden]) ~ :not([hidden]),
+  .spacing-compact .space-y-5 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.5rem !important;
+  }
+  .spacing-compact .space-y-3 > :not([hidden]) ~ :not([hidden]),
+  .spacing-compact .space-y-2 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.35rem !important;
+  }
+
+  .spacing-spacious .space-y-6 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 2rem !important;
+  }
+
+  /* 1-Page A4 Compression Mode */
+  .fit-one-page {
+    font-size: 0.82rem !important;
+    line-height: 1.25 !important;
+  }
+
+  .fit-one-page h1 {
+    font-size: 1.4rem !important;
+    line-height: 1.2 !important;
+    margin-bottom: 0.2rem !important;
+  }
+
+  .fit-one-page h2 {
+    font-size: 0.85rem !important;
+    margin-bottom: 0.25rem !important;
+    padding-bottom: 0.15rem !important;
+  }
+
+  .fit-one-page h3 {
+    font-size: 0.8rem !important;
+    margin-bottom: 0.1rem !important;
+  }
+
+  .fit-one-page p,
+  .fit-one-page li,
+  .fit-one-page span {
+    font-size: 0.76rem !important;
+    line-height: 1.25 !important;
+  }
+
+  .fit-one-page .p-8,
+  .fit-one-page .p-6,
+  .fit-one-page .p-10 {
+    padding: 0.85rem !important;
+  }
+
+  .fit-one-page .px-8,
+  .fit-one-page .px-6,
+  .fit-one-page .px-10 {
+    padding-left: 0.85rem !important;
+    padding-right: 0.85rem !important;
+  }
+
+  .fit-one-page .py-8,
+  .fit-one-page .py-6,
+  .fit-one-page .py-10 {
+    padding-top: 0.6rem !important;
+    padding-bottom: 0.6rem !important;
+  }
+
+  .fit-one-page .space-y-6 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.55rem !important;
+  }
+
+  .fit-one-page .space-y-5 > :not([hidden]) ~ :not([hidden]),
+  .fit-one-page .space-y-4 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.4rem !important;
+  }
+
+  .fit-one-page .space-y-3 > :not([hidden]) ~ :not([hidden]),
+  .fit-one-page .space-y-2 > :not([hidden]) ~ :not([hidden]) {
+    margin-top: 0.25rem !important;
+  }
+
+  .fit-one-page .gap-8 {
+    gap: 0.75rem !important;
+  }
+
+  .fit-one-page .gap-6,
+  .fit-one-page .gap-5 {
+    gap: 0.5rem !important;
+  }
+
+  .fit-one-page .gap-4,
+  .fit-one-page .gap-3 {
+    gap: 0.35rem !important;
+  }
+
+  .fit-one-page .min-h-\[1050px\],
+  .fit-one-page .min-h-\[1100px\] {
+    min-height: auto !important;
+  }
+
+  .fit-one-page .w-28,
+  .fit-one-page .h-28 {
+    width: 3.5rem !important;
+    height: 3.5rem !important;
+  }
+
+  .fit-one-page .w-24,
+  .fit-one-page .h-24 {
+    width: 3rem !important;
+    height: 3rem !important;
+  }
+
+  .fit-one-page .mb-6 {
+    margin-bottom: 0.5rem !important;
+  }
+
+  .fit-one-page .mb-4 {
+    margin-bottom: 0.35rem !important;
+  }
+}
+

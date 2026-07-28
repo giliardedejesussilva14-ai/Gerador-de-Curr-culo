@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Currículo Pro",
+  "description": "Gerador de currículo completo com templates modernos, inteligência artificial e exportação profissional em PDF e Word.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
